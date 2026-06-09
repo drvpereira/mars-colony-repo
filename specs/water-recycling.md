@@ -16,6 +16,7 @@ system must recover and reuse as much water as physically possible.
 | Daily water budget (whole colony) | 600 litres           |
 | Greenhouse share of budget        | **to be negotiated** |
 | Water color                       | Orange               |
+| Water temerature                  | 8 degrees C          |
 
 ## Why this matters to the greenhouse
 
