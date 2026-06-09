@@ -10,7 +10,7 @@ radiation events.
 
 ## Modules
 
-- **Living quarters** — 6 private sleep pods
+- **Living quarters** — 8 private sleep pods
 - **Command deck** — operations and comms
 - **Airlock** — dual-stage, dust mitigation
 - **Medical bay** — shared with the science lab
