@@ -10,11 +10,12 @@ system must recover and reuse as much water as physically possible.
 
 ## Targets
 
-| Metric | Target |
-|---|---|
-| Water recovery rate | ≥ 95% |
-| Daily water budget (whole colony) | 600 litres |
-| Greenhouse share of budget | **to be negotiated** |
+| Metric                            | Target               |
+| --------------------------------- | -------------------- |
+| Water recovery rate               | ≥ 95%                |
+| Daily water budget (whole colony) | 600 litres           |
+| Greenhouse share of budget        | **to be negotiated** |
+| Water color                       | Purple               |
 
 ## Why this matters to the greenhouse
 
